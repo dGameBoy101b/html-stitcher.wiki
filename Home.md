@@ -1,0 +1,5 @@
+Simply create a template html file with elements using the `py-stitch` attribute to specify the file path to the other html file that should be inserted inside the element. Header items of inserted html files are inserted into the template header while bodies are inserted where specified by the `py-stitch` attribute.
+
+To start the stitching process simply launch the main program, use the commands to navigate to the base file directory containing both the template html file and all the insertion html files, and finally use the `template` command to begin the process relative to the current directory.
+
+The whole process can be started automatically be instantiating a `Stitcher` object from the `stitcher` module with appropriate parameters. The object will automatically destroy itself at the end of the process.
